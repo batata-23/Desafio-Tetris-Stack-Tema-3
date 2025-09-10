@@ -1,13 +1,4 @@
-# Tetris Stack - Projeto em C (Fila e Pilha)
 
-Este projeto implementa estruturas de dados clássicas (fila circular e pilha) em C
-e as aplica ao gerenciamento de peças do jogo *Tetris Stack*.
-Objetivos cumpridos:
-- Implementação de fila circular para as peças futuras.
-- Implementação de pilha para reserva de peças (hold).
-- Operações: enfileirar, desenfileirar, empilhar, desempilhar, trocar entre as estruturas.
-- Integração e menu interativo para testes manuais.
-- Modularização em múltiplos arquivos `.c`/`.h`, `Makefile` e `README.md`.
 
 ## Estrutura do repositório
 ```
